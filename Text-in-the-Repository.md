@@ -1,0 +1,1 @@
+GitHub repositories as the new project pages and web pages for more general content than code. For text that wants to be read.  
